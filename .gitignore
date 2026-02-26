@@ -63,8 +63,10 @@
 # Setup and deployment scripts
 !shutsujin_departure.sh
 !shutsujin_departure_v2.sh
+!shutsujin_departure_v3.sh
 !first_setup.sh
 !first_setup_v2.sh
+!first_setup_v3.sh
 !setup.sh
 !install.bat
 
